@@ -1,0 +1,120 @@
+body {
+    background-color: rgb(234, 238, 240);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    
+}
+
+header {
+    display: flex;
+    background-color: lightgreen;
+    width:85vw;
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    
+   
+
+}
+
+nav {
+    display: flex;
+    background-color: lightcoral;
+    width: 85vw;
+    height: 5vh;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   
+
+}
+
+div {
+    display: flex;
+    background-color: lightgrey;
+    width: 85vw;
+    height: 50vh;
+    flex-direction: row-reverse;
+    justify-content: center;
+    gap: 4px;
+    
+}
+
+main {
+    display: flex;
+    background-color: lightskyblue;
+    width: 75vw;
+    height: auto;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    gap: 4px;
+    
+}
+
+article {
+    background-color: lightsalmon;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    width: 72vw;
+    height: auto;
+    
+}
+
+section {
+    background-color: blue;
+    width: 75vw;
+    height: 6vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+figure {
+    background-color: aqua;
+    width: 28vw;
+    height: 10vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+   
+}
+
+p {
+    background-color: aqua;
+    width: 28vw;
+    height: 10vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+
+aside {
+    background-color: lightgoldenrodyellow;
+    height: auto;
+    width: 9vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+    
+
+footer {
+    background-color: blueviolet;
+    width: 85vw;
+    height: 10vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+   
+}
